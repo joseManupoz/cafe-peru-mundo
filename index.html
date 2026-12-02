@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Café del Perú y del Mundo ☕</title>
+<meta name="description" content="Todo sobre el café: historia, regiones cafetaleras del Perú, mapa interactivo, recetas, métodos de preparación y más.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero" id="inicio">
+  <nav class="nav">
+    <div class="logo">☕ Café Perú &amp; Mundo</div>
+    <ul class="menu" id="menu">
+      <li><a href="#historia">Historia</a></li>
+      <li><a href="#peru">Café en el Perú</a></li>
+      <li><a href="#regiones">Regiones</a></li>
+      <li><a href="#mapa">Mapa</a></li>
+      <li><a href="#mundo">En el Mundo</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#recetas">Recetas</a></li>
+      <li><a href="#preparacion">Preparación</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="hamburguesa" id="hamburguesa" aria-label="Menú">☰</button>
+  </nav>
+  <div class="hero-contenido">
+    <h1>El Café en el Perú y el Mundo</h1>
+    <p>Un recorrido por el grano que conquistó el planeta: historia, regiones, variedades, recetas y cultura cafetalera.</p>
+    <a href="#historia" class="btn">Comenzar el viaje ↓</a>
+  </div>
+</header>
+
+<!-- HISTORIA -->
+<section class="seccion" id="historia">
+  <h2>📜 Historia del Café</h2>
+  <div class="grid-2">
+    <div class="tarjeta">
+      <h3>Orígenes en Etiopía</h3>
+      <p>El café (Coffea arabica) nació en las tierras altas de Etiopía. Según la leyenda, el pastor Kaldi descubrió las propiedades energizantes del fruto al notar que sus cabras se volvían más activas tras comer los frutos rojos del cafeto.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Expansión por el mundo</h3>
+      <p>Desde Arabia (siglo XV) el café llegó a Persia, Turquía y Europa. Los holandeses lo llevaron a Java (Indonesia) y las plantas viajaron al Caribe, América Central y Sudamérica, transformándose en uno de los productos más comercializados del mundo.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>El café llega al Perú</h3>
+      <p>El cafeto llegó a Perú a mediados del siglo XVIII, traído por colonizadores. La producción se consolidó en el siglo XIX y hoy el café peruano es reconocido mundialmente por su calidad de taza.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>El café hoy</h3>
+      <p>El café es la segunda bebida más consumida del mundo después del agua. Brasil y Vietnam son los mayores productores; Perú se ubica entre los primeros productores de café arábigo a nivel mundial.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAFÉ EN EL PERÚ -->
+<section class="seccion oscuro" id="peru">
+  <h2>🇵🇪 El Café en el Perú</h2>
+  <p class="intro">Perú es uno de los principales productores de café arábigo del mundo. Su producción se concentra en la selva alta andina, entre los 800 y 2,200 msnm, con granos de excelente calidad debido a las condiciones climáticas únicas de los Andes.</p>
+  <div class="grid-3">
+    <div class="dato"><span class="numero">50+</span><p>provincias cafetaleras distribuidas en 10 regiones del país</p></div>
+    <div class="dato"><span class="numero">~90%</span><p>de la producción peruana es café arábigo, la especie más valorada</p></div>
+    <div class="dato"><span class="numero">1ra</span><p>posición mundial en café orgánico certificado (referencial, según años)</p></div>
+  </div>
+  <div class="grid-2" style="margin-top:2rem">
+    <div class="tarjeta">
+      <h3>Cafés de especialidad</h3>
+      <p>El Perú destaca en el mercado de cafés especiales: variedades como el <strong>Bourbon</strong>, <strong>Typica</strong>, <strong>Caturra</strong> y el exclusivo <strong>Geisha</strong> obtienen altas puntuaciones en concursos internacionales.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Producción sostenible</h3>
+      <p>Miles de pequeños productores trabajan bajo sistemas agroforestales (cafetal bajo sombra), lo que protege la biodiversidad de la Amazonía y las yungas andinas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REGIONES -->
+<section class="seccion" id="regiones">
+  <h2>🗺️ Principales Regiones Cafetaleras del Perú</h2>
+  <div class="tabla-contenedor">
+    <table>
+      <thead>
+        <tr><th>Región</th><th>Zona cafetalera</th><th>Perfil de taza (característico)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Cajamarca</td><td>Norte andino</td><td>Chocolate, caramelo, cítricos</td></tr>
+        <tr><td>Amazonas</td><td>Norte andino</td><td>Frutal, floral, acidez brillante</td></tr>
+        <tr><td>San Martín</td><td>Nororiental</td><td>Nueces, cacao, dulzor intenso</td></tr>
+        <tr><td>Huánuco</td><td>Centro</td><td>Herbal, frutal tropical</td></tr>
+        <tr><td>Pasco / Junín</td><td>Centro</td><td>Panela, frutas amarillas, balance</td></tr>
+        <tr><td>Cusco</td><td>Sur</td><td>Floral, jazmín, té, elegante</td></tr>
+        <tr><td>Puno</td><td>Sur</td><td>Frutal, acidez viva, cuerpo medio</td></tr>
+        <tr><td>Ayacucho / Apurímac</td><td>Sur</td><td>Cacao, especias, dulzor</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="nota">☀️ Dato curioso: el grano peruano crece bajo sombra natural en microclimas andinos, lo que le da una maduración lenta y un perfil de sabor complejo.</p>
+</section>
+
+<!-- MAPA INTERACTIVO -->
+<section class="seccion oscuro" id="mapa">
+  <h2>🗺️ Mapa Interactivo — Regiones Cafetaleras</h2>
+  <p class="intro">Haz clic en un punto del mapa para conocer cada región cafetalera del Perú.</p>
+  <div class="mapa-contenedor">
+    <svg viewBox="0 0 400 560" class="mapa-peru" role="img" aria-label="Mapa del Perú con regiones cafetaleras">
+      <polygon points="60,70 110,55 150,70 165,110 150,150 175,190 210,215 245,210 285,235 320,270 335,320 300,360 265,380 255,430 235,470 225,520 190,535 160,505 130,460 110,400 85,340 60,280 45,200 50,120"
+        fill="#3d5a3d" stroke="#b07d4f" stroke-width="3" stroke-linejoin="round"/>
+      <g id="puntos-mapa"></g>
+    </svg>
+    <div class="mapa-info" id="mapa-info">
+      <h3 id="info-titulo">Selecciona una región ☝️</h3>
+      <p id="info-texto">Toca uno de los puntos cafés en el mapa para ver la información de cada región productora.</p>
+      <div class="mapa-stats" id="info-stats"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EL CAFÉ EN EL MUNDO -->
+<section class="seccion" id="mundo">
+  <h2>🌍 El Café en el Mundo</h2>
+  <div class="grid-3">
+    <div class="tarjeta mundo"><h3>🇧🇷 Brasil</h3><p>El mayor productor mundial. Cafés de cuerpo completo, notas a chocolate y nuez.</p></div>
+    <div class="tarjeta mundo"><h3>🇻🇳 Vietnam</h3><p>Líder en café robusta, base de los blends y del famoso café con leche helado vietnamita.</p></div>
+    <div class="tarjeta mundo"><h3>🇨🇴 Colombia</h3><p>Famoso por su café suave y aromático; su marca "Café de Colombia" es mundialmente reconocida.</p></div>
+    <div class="tarjeta mundo"><h3>🇪🇹 Etiopía</h3><p>Cuna del café arábigo. Sabores florales, frutales y de té negro inigualables.</p></div>
+    <div class="tarjeta mundo"><h3>🇮🇩 Indonesia</h3><p>Java, Sumatra y el célebre Kopi Luwak. Perfiles terrosos, especiados y de cuerpo pesado.</p></div>
+    <div class="tarjeta mundo"><h3>🇮🇹 Italia</h3><p>La cuna del espresso. La cultura del bar italiano definió cómo bebemos espresso hoy.</p></div>
+    <div class="tarjeta mundo"><h3>🇹🇷 Turquía</h3><p>Patrimonio de la humanidad: el café turco se prepara en cezve y se sirve con espuma.</p></div>
+    <div class="tarjeta mundo"><h3>🇯🇵 Japón</h3><p>Reinventó el café con métodos de filtrado precisos (V60, sifón) y cultura del kissaten.</p></div>
+    <div class="tarjeta mundo"><h3>🇵🇪 Perú</h3><p>Entre los primeros productores de arábigo del mundo y líder en café orgánico certificado.</p></div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="seccion oscuro" id="galeria">
+  <h2>📸 Galería</h2>
+  <p class="intro">Un vistazo al mundo cafetalero: del cafetal andino a tu taza.</p>
+  <div class="galeria-grid">
+    <figure><img src="img/taza-cafe.jpg" alt="Taza de café peruano" loading="lazy"><figcaption>Taza de café peruano</figcaption></figure>
+    <figure><img src="img/granos-cafe.jpg" alt="Granos de café de especialidad" loading="lazy"><figcaption>Granos de especialidad</figcaption></figure>
+    <figure><img src="img/cafetal-andes.jpg" alt="Cafetal en los Andes peruanos" loading="lazy"><figcaption>Cafetal andino</figcaption></figure>
+    <figure><img src="img/metodos.jpg" alt="Métodos de preparación de café" loading="lazy"><figcaption>Métodos de preparación</figcaption></figure>
+    <figure><img src="img/latte-art.jpg" alt="Arte latte" loading="lazy"><figcaption>Arte latte</figcaption></figure>
+    <figure><img src="img/cosecha.jpg" alt="Cosecha de cerezas de café" loading="lazy"><figcaption>Cosecha de cerezas</figcaption></figure>
+    <figure><img src="img/mundo-cafetero.jpg" alt="Mapa del mundo cafetero" loading="lazy"><figcaption>Mundo cafetero</figcaption></figure>
+    <figure><img src="img/tostado.jpg" alt="Granos de café tostado" loading="lazy"><figcaption>El tostado perfecto</figcaption></figure>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-cerrar" id="lightbox-cerrar" aria-label="Cerrar">✕</button>
+  <img id="lightbox-img" src="" alt="">
+  <p id="lightbox-caption"></p>
+</div>
+
+<!-- RECETAS -->
+<section class="seccion" id="recetas">
+  <h2>🍮 Recetas para Preparar en Casa</h2>
+  <div class="grid-2">
+    <div class="receta">
+      <h3>☕ Café Pasado Peruano (tullpa)</h3>
+      <p class="receta-desc">El clásico de la sierra peruana: cargado, aromático y servido bien caliente.</p>
+      <h4>Ingredientes</h4>
+      <ul>
+        <li>4 cucharadas de café molido grueso</li>
+        <li>1 litro de agua</li>
+        <li>Azúcar o panela al gusto</li>
+        <li>Un pedazo de tela limpia (tullpa) o filtro de tela</li>
+      </ul>
+      <h4>Preparación</h4>
+      <ol>
+        <li>Hierve el agua en una tetera o olla.</li>
+        <li>Coloca el café molido en la tela formando un saquito y déjalo reposar en el agua hirviendo 3–4 minutos.</li>
+        <li>Retira la tela con cuidado, exprimiendo suavemente.</li>
+        <li>Endulza al gusto y sirve bien caliente.</li>
+      </ol>
+    </div>
+    <div class="receta">
+      <h3>🧊 Cold Brew Casero</h3>
+      <p class="receta-desc">Suave, dulce y refrescante. Perfecto para días calurosos.</p>
+      <h4>Ingredientes</h4>
+      <ul>
+        <li>100 g de café molido grueso</li>
+        <li>1 litro de agua fría o a temperatura ambiente</li>
+        <li>Un frasco grande con tapa</li>
+      </ul>
+      <h4>Preparación</h4>
+      <ol>
+        <li>Mezcla el café con el agua en el frasco.</li>
+        <li>Tapa y deja reposar 12–16 horas a temperatura ambiente o en la nevera.</li>
+        <li>Filtra con un colador de tela o papel.</li>
+        <li>Sirve con hielo; puedes agregar leche o miel.</li>
+      </ol>
+    </div>
+    <div class="receta">
+      <h3>🫧 Espresso Tonic</h3>
+      <p class="receta-desc">Amargo, cítrico y burbujeante. Un cóctel sin alcohol de autor.</p>
+      <h4>Ingredientes</h4>
+      <ul>
+        <li>1 shot de espresso (o 30 ml de café muy fuerte)</li>
+        <li>150 ml de agua tónica bien fría</li>
+        <li>Hielo</li>
+        <li>Rodaja de naranja o limón</li>
+      </ul>
+      <h4>Preparación</h4>
+      <ol>
+        <li>Llena un vaso alto con hielo.</li>
+        <li>Vierte la tónica con cuidado para no perder las burbujas.</li>
+        <li>Agrega el espresso lentamente sobre el hielo para crear capas.</li>
+        <li>Decora con la rodaja de cítrico.</li>
+      </ol>
+    </div>
+    <div class="receta">
+      <h3>🥛 Cappuccino Casero</h3>
+      <p class="receta-desc">Espresso, leche vaporizada y espuma en partes iguales.</p>
+      <h4>Ingredientes</h4>
+      <ul>
+        <li>1 shot de espresso o 60 ml de café fuerte</li>
+        <li>120 ml de leche entera</li>
+        <li>Cacao en polvo para espolvorear (opcional)</li>
+      </ul>
+      <h4>Preparación</h4>
+      <ol>
+        <li>Calienta la leche sin hervir (65–70 °C) y espúmala con batidor o french press.</li>
+        <li>Vierte el espresso en una taza grande.</li>
+        <li>Agrega la leche y remata con una capa generosa de espuma.</li>
+        <li>Espolvorea cacao y disfruta.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- PREPARACIÓN -->
+<section class="seccion oscuro" id="preparacion">
+  <h2>🫖 Métodos de Preparación</h2>
+  <div class="grid-3">
+    <div class="metodo"><h3>Espresso</h3><p>Agua a presión (9 bares) atraviesa café finamente molido. Intenso y concentrado, base de latte, cappuccino y flat white.</p></div>
+    <div class="metodo"><h3>V60 / Pour Over</h3><p>Goteo manual con papel. Resalta la acidez y las notas florales y frutales — ideal para cafés especiales peruanos.</p></div>
+    <div class="metodo"><h3>Prensa Francesa</h3><p>Infusión directa sin filtro de papel. Cuerpo pleno y textura sedosa, fácil de preparar en casa.</p></div>
+    <div class="metodo"><h3>Aeropress</h3><p>Presión manual con filtro. Taza limpia y dulce en menos de 2 minutos, perfecto para viajar.</p></div>
+    <div class="metodo"><h3>Cold Brew</h3><p>Extracción en frío durante 12–24 horas. Suave, dulce y bajo en acidez, ideal para verano.</p></div>
+    <div class="metodo"><h3>Café pasado (Perú) ☕</h3><p>El método tradicional peruano: café molido en tela (tullpa) sobre la tetera, servido bien cargado en desayunos de la sierra.</p></div>
+  </div>
+  <div class="consejo">
+    <h3>💡 La regla de oro</h3>
+    <p>Proporción recomendada: <strong>1:15 a 1:17</strong> (1 g de café por cada 15–17 g de agua). Usa agua a <strong>90–96 °C</strong> y siempre café recién molido. Muele justo antes de preparar.</p>
+  </div>
+</section>
+
+<!-- GLOSARIO -->
+<section class="seccion" id="glosario">
+  <h2>📖 Glosario Cafetalero</h2>
+  <div class="grid-3">
+    <div class="glosario"><h3>Arábigo (Arabica)</h3><p>Especie de café de mayor calidad, cultivada en altura (más de 900 msnm). Perú produce mayoritariamente arábigo.</p></div>
+    <div class="glosario"><h3>Robusta</h3><p>Especie más resistente y con más cafeína (hasta el doble). Perfil más amargo; base del espresso comercial.</p></div>
+    <div class="glosario"><h3>Altura</h3><p>A mayor altitud, mayor densidad del grano y mayor acidez y complejidad en taza. Los andinos peruanos (1,200–2,000 msnm) son de altura.</p></div>
+    <div class="glosario"><h3>Tueste</h3><p>Claro (acidez alta, sabores florales), medio (balance dulzor-acidez) y oscuro (amargo, cuerpo pesado, notas tostadas).</p></div>
+    <div class="glosario"><h3>Notas de sabor</h3><p>Aromas y sabores percibidos en la taza: chocolate, frutas, flores, caramelo, cítricos, especias, etc.</p></div>
+    <div class="glosario"><h3>Café de especialidad</h3><p>Café de calidad superior (80+ puntos en cata SCA), trazable, con procesos controlados desde la finca.</p></div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="seccion oscuro" id="contacto">
+  <h2>✉️ Contáctanos</h2>
+  <p class="intro">¿Tienes preguntas, sugerencias o quieres colaborar con el proyecto? Escríbenos.</p>
+  <form class="formulario" id="formulario" action="mailto:tucorreo@ejemplo.com" method="post" enctype="text/plain">
+    <div class="fila">
+      <div class="campo">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+      </div>
+      <div class="campo">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+      </div>
+    </div>
+    <div class="campo">
+      <label for="asunto">Asunto</label>
+      <input type="text" id="asunto" name="asunto" placeholder="¿Sobre qué quieres hablar?" required>
+    </div>
+    <div class="campo">
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+    </div>
+    <button type="submit" class="btn">Enviar mensaje ✉️</button>
+    <p class="form-nota">💡 Para recibir mensajes sin abrir tu correo, crea una cuenta gratis en <strong>formspree.io</strong>, crea un formulario y reemplaza el <code>action</code> del formulario por la URL que te den.</p>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>☕ Café Perú &amp; Mundo — Hecho con pasión por el café.</p>
+  <p class="mini">Página educativa. Los datos son referenciales y pueden variar según la fuente y el año.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
